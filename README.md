@@ -6,9 +6,9 @@
   </p>
 </h1>
 <p align="left" style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #ddd;">
-  ðŸŒ± Currently exploring React.js & Time Series Analytics<br>
-  ðŸ¤ Open to collaborations in applied research and development<br>
-  ðŸ“« <a href="https://www.linkedin.com/in/anish-biswas-b08077200/" style="color: #3F8CFF;">Connect on LinkedIn</a>
+ 🌱 Currently exploring React.js & Time Series Analytics<br>
+  🤝 Open to collaborations in applied research and development<br>
+  📫 Connect on Linkedin : <a href="https://www.linkedin.com/in/anish-biswas-b08077200/"
 </p>
 
 <h3>Languages</h3>
