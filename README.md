@@ -150,7 +150,6 @@
 
 
 ```html
-ðŸ› ï¸ Build(); ðŸ“ˆ Analyze(); ðŸ‘¨â€ðŸ’» Persist(); â™¾ï¸ Repeat();
+🛠️ Build(); 📈 Analyze(); 👨‍💻 Persist(); ♾️ Repeat();
 ```
-
 
