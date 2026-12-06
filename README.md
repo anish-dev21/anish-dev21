@@ -6,9 +6,9 @@
   </p>
 </h1>
 <p align="left" style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #ddd;">
-  🌱 Currently exploring React.js & Time Series Analytics<br>
-  🤝 Open to collaborations in applied research and development<br>
-  📫 <a href="https://www.linkedin.com/in/anish-biswas-b08077200/" style="color: #3F8CFF;">Connect on LinkedIn</a>
+  ðŸŒ± Currently exploring React.js & Time Series Analytics<br>
+  ðŸ¤ Open to collaborations in applied research and development<br>
+  ðŸ“« <a href="https://www.linkedin.com/in/anish-biswas-b08077200/" style="color: #3F8CFF;">Connect on LinkedIn</a>
 </p>
 
 <h3>Languages</h3>
@@ -81,12 +81,13 @@
 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anish-dev21&show_icons=true&theme=tokyonight&hide_title=true&include_all_commits=true&count_private=true" width="47%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=anish-dev21&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true" width="47%" alt="GitHub stats for Anish Biswas" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=anish-dev21&amp;layout=compact&amp;theme=tokyonight&amp;langs_count=8" width="47%" alt="Most used languages in public repositories" />
 </p>
 
 <h3 style="font-weight: bold;">Projects I worked on</h3>
 
-<p><strong>🤖 Bilingual Student Chatbot</strong> 
+<p><strong>ðŸ¤– Bilingual Student Chatbot</strong> 
   <a href="https://www.python.org" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   </a>
@@ -105,7 +106,7 @@
 </p>
 <p>Created a bilingual NLP chatbot to facilitate seamless student information retrieval with advanced query understanding.</p>
 
-<p><strong>🧠 AI Code Optimization Plugin</strong> 
+<p><strong>ðŸ§  AI Code Optimization Plugin</strong> 
   <a href="https://www.python.org" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   </a>
@@ -121,7 +122,7 @@
 </p>
 <p>Developed a JetBrains IDE plugin enabling AI-based code refactoring, error detection, and real-time performance tuning.</p>
 
-<p><strong>⚽ FIFA Player Rating Model</strong> 
+<p><strong>âš½ FIFA Player Rating Model</strong> 
   <a href="https://www.python.org" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   </a>
@@ -134,7 +135,7 @@
 </p>
 <p>Applied interpretable ML algorithms to predict FIFA player ratings from performance data.</p>
 
-<p><strong>🔋 Electric Vehicle Recommendation Bot</strong>  
+<p><strong>ðŸ”‹ Electric Vehicle Recommendation Bot</strong>  
   <a href="https://www.python.org" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   </a>
@@ -149,8 +150,7 @@
 
 
 ```html
-🛠️ Build(); 📈 Analyze(); 👨‍💻 Persist(); ♾️ Repeat();
+ðŸ› ï¸ Build(); ðŸ“ˆ Analyze(); ðŸ‘¨â€ðŸ’» Persist(); â™¾ï¸ Repeat();
 ```
-
 
 
