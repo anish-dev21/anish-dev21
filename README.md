@@ -87,7 +87,7 @@
 
 <h3 style="font-weight: bold;">Projects I worked on</h3>
 
-<p><strong>ðŸ¤– Bilingual Student Chatbot</strong> 
+<p><strong>🤖 Bilingual Student Chatbot</strong> 
   <a href="https://www.python.org" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   </a>
@@ -106,7 +106,7 @@
 </p>
 <p>Created a bilingual NLP chatbot to facilitate seamless student information retrieval with advanced query understanding.</p>
 
-<p><strong>ðŸ§  AI Code Optimization Plugin</strong> 
+<p><strong>🧠 AI Code Optimization Plugin</strong> 
   <a href="https://www.python.org" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   </a>
@@ -122,7 +122,7 @@
 </p>
 <p>Developed a JetBrains IDE plugin enabling AI-based code refactoring, error detection, and real-time performance tuning.</p>
 
-<p><strong>âš½ FIFA Player Rating Model</strong> 
+<p><strong>⚽ FIFA Player Rating Model</strong> 
   <a href="https://www.python.org" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   </a>
@@ -135,7 +135,7 @@
 </p>
 <p>Applied interpretable ML algorithms to predict FIFA player ratings from performance data.</p>
 
-<p><strong>ðŸ”‹ Electric Vehicle Recommendation Bot</strong>  
+<p><strong>🔋 Electric Vehicle Recommendation Bot</strong>  
   <a href="https://www.python.org" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   </a>
@@ -147,7 +147,6 @@
   </a>
 </p>
 <p>Built a conversational agent recommending electric vehicles designed to user preferences and criteria.</p>
-
 
 ```html
 🛠️ Build(); 📈 Analyze(); 👨‍💻 Persist(); ♾️ Repeat();
