@@ -8,7 +8,7 @@
 <p align="left" style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #ddd;">
  🌱 Currently exploring React.js & Time Series Analytics<br>
   🤝 Open to collaborations in applied research and development<br>
-  📫 Connect on Linkedin : <a href="https://www.linkedin.com/in/anish-biswas-b08077200/"
+  📫 <a href="https://www.linkedin.com/in/anish-biswas-b08077200/"
 </p>
 
 <h3>Languages</h3>
